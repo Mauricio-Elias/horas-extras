@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indicadores de Novembro - 2025 | Consórcio Seriemas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="logo-seriemas.png" alt="Logo Seriemas" class="logo">
+                    <div class="title-section">
+                        <h1>Indicadores de RH</h1>
+                        <p>Recursos Humanos Consórcio Seriemas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- KPIs Section -->
+        <section class="kpis-section">
+            <h2>Indicadores de Novembro - 2025</h2>
+            
+            <div class="kpi-grid">
+                <div class="kpi-card green">
+                    <div class="kpi-icon">$</div>
+                    <div class="kpi-content">
+                        <h3>Custo Horas Extras 50%</h3>
+                        <p class="kpi-value" id="custo-50">R$ 0,00</p>
+                        <p class="kpi-subtitle">Custo total das horas extras a 50%</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card yellow">
+                    <div class="kpi-icon">$</div>
+                    <div class="kpi-content">
+                        <h3>Custo Horas Extras 70%</h3>
+                        <p class="kpi-value" id="custo-70">R$ 0,00</p>
+                        <p class="kpi-subtitle">Custo total das horas extras a 70%</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card red">
+                    <div class="kpi-icon">$</div>
+                    <div class="kpi-content">
+                        <h3>Custo Horas Extras 100%</h3>
+                        <p class="kpi-value" id="custo-100">R$ 0,00</p>
+                        <p class="kpi-subtitle">Custo total das horas extras a 100%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main KPIs -->
+        <section class="main-kpis-section">
+            <h2>Indicadores Principais</h2>
+            
+            <div class="kpi-grid-4">
+                <div class="kpi-card blue">
+                    <div class="kpi-icon">💰</div>
+                    <div class="kpi-content">
+                        <h3>Custo Total de Horas Extras</h3>
+                        <p class="kpi-value" id="custo-total">R$ 0,00</p>
+                        <p class="kpi-subtitle" id="qtd-colaboradores">0 colaboradores</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card purple">
+                    <div class="kpi-icon">⏰</div>
+                    <div class="kpi-content">
+                        <h3>Total de Horas Extras</h3>
+                        <p class="kpi-value" id="total-horas">0h</p>
+                        <p class="kpi-subtitle">Novembro/2025</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card indigo">
+                    <div class="kpi-icon">📊</div>
+                    <div class="kpi-content">
+                        <h3>Média por Colaborador</h3>
+                        <p class="kpi-value" id="media-horas">0h</p>
+                        <p class="kpi-subtitle">Média mensal</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card orange">
+                    <div class="kpi-icon">📈</div>
+                    <div class="kpi-content">
+                        <h3>% sobre Folha</h3>
+                        <p class="kpi-value" id="percentual-folha">0%</p>
+                        <p class="kpi-subtitle" id="total-folha">Total folha: R$ 0,00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rankings Section -->
+        <section class="rankings-section">
+            <h2>Rankings de Horas Extras - Novembro/2025</h2>
+            
+            <div class="rankings-grid">
+                <!-- Top 10 Colaboradores -->
+                <div class="ranking-card">
+                    <h3>🏆 Top 10 Colaboradores</h3>
+                    <div id="top-colaboradores" class="ranking-list"></div>
+                </div>
+
+                <!-- Top 10 Cargos -->
+                <div class="ranking-card">
+                    <h3>💼 Top 10 Cargos</h3>
+                    <div id="top-cargos" class="ranking-list"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Setores Section -->
+        <section class="setores-section">
+            <h2>Análise por Setor</h2>
+            <h3>Distribuição de Horas Extras por Setor</h3>
+            <div id="setores-list" class="setores-list"></div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Elaborado e Atualizado Por: Mauricio Elias</p>
+            <p>Última Atualização: <span id="ultima-atualizacao">-</span></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
