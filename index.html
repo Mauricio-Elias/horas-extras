@@ -58,6 +58,37 @@
             </div>
         </section>
 
+        <!-- Filtros de Segmentação -->
+        <section class="filtros-section">
+            <h2>Filtros de Segmentação</h2>
+            <div class="filtros-grid">
+                <div class="filtro-item">
+                    <label for="filtro-setor">🏭 Setor</label>
+                    <select id="filtro-setor">
+                        <option value="">Todos os Setores</option>
+                    </select>
+                </div>
+                <div class="filtro-item">
+                    <label for="filtro-cargo">💼 Cargo</label>
+                    <select id="filtro-cargo">
+                        <option value="">Todos os Cargos</option>
+                    </select>
+                </div>
+                <div class="filtro-item">
+                    <label for="filtro-tipo">⏰ Tipo de Hora Extra</label>
+                    <select id="filtro-tipo">
+                        <option value="">Todos os Tipos</option>
+                        <option value="50">50%</option>
+                        <option value="70">70%</option>
+                        <option value="100">100%</option>
+                    </select>
+                </div>
+                <div class="filtro-item" style="align-self: flex-end;">
+                    <button class="btn-limpar-filtros" onclick="limparFiltros()">🗑️ Limpar Filtros</button>
+                </div>
+            </div>
+        </section>
+
         <!-- Main KPIs -->
         <section class="main-kpis-section">
             <h2>Indicadores Principais</h2>
@@ -96,6 +127,62 @@
                         <h3>% sobre Folha</h3>
                         <p class="kpi-value" id="percentual-folha">0%</p>
                         <p class="kpi-subtitle" id="total-folha">Total folha: R$ 0,00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Distribuição por Tipo Section -->
+        <section class="distribuicao-section">
+            <h2>Distribuição por Tipo de Hora Extra</h2>
+            <h3>Distribuição de Horas e Custos por Tipo</h3>
+            
+            <div class="distribuicao-grid">
+                <div class="distribuicao-item">
+                    <div class="distribuicao-header">
+                        <div class="distribuicao-info">
+                            <h4>Horas Extras 50%</h4>
+                            <p class="distribuicao-percentual" id="perc-horas-50">0%</p>
+                        </div>
+                        <div class="distribuicao-stats">
+                            <div class="distribuicao-value" id="horas-50">0h</div>
+                            <div class="distribuicao-cost" id="custo-dist-50">R$ 0,00</div>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill green" id="bar-50" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <div class="distribuicao-item">
+                    <div class="distribuicao-header">
+                        <div class="distribuicao-info">
+                            <h4>Horas Extras 70%</h4>
+                            <p class="distribuicao-percentual" id="perc-horas-70">0%</p>
+                        </div>
+                        <div class="distribuicao-stats">
+                            <div class="distribuicao-value" id="horas-70">0h</div>
+                            <div class="distribuicao-cost" id="custo-dist-70">R$ 0,00</div>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill yellow" id="bar-70" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <div class="distribuicao-item">
+                    <div class="distribuicao-header">
+                        <div class="distribuicao-info">
+                            <h4>Horas Extras 100%</h4>
+                            <p class="distribuicao-percentual" id="perc-horas-100">0%</p>
+                        </div>
+                        <div class="distribuicao-stats">
+                            <div class="distribuicao-value" id="horas-100">0h</div>
+                            <div class="distribuicao-cost" id="custo-dist-100">R$ 0,00</div>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill red" id="bar-100" style="width: 0%"></div>
                     </div>
                 </div>
             </div>

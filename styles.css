@@ -233,6 +233,209 @@ h3 {
     color: #64748b;
 }
 
+/* Distribuição por Tipo */
+.distribuicao-section h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 1.5rem;
+}
+
+.distribuicao-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.distribuicao-item {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.distribuicao-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.distribuicao-info h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 0.25rem;
+}
+
+.distribuicao-percentual {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #3b82f6;
+    margin: 0;
+}
+
+.distribuicao-stats {
+    text-align: right;
+}
+
+.distribuicao-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.distribuicao-cost {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.progress-fill.green {
+    background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.progress-fill.yellow {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.progress-fill.red {
+    background: linear-gradient(90deg, #ef4444, #f87171);
+}
+
+/* Distribuição por Tipo */
+.distribuicao-section h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 1.5rem;
+}
+
+.distribuicao-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.distribuicao-item {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.distribuicao-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.distribuicao-info h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 0.25rem;
+}
+
+.distribuicao-percentual {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #3b82f6;
+    margin: 0;
+}
+
+.distribuicao-stats {
+    text-align: right;
+}
+
+.distribuicao-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.distribuicao-cost {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.progress-fill.green {
+    background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.progress-fill.yellow {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.progress-fill.red {
+    background: linear-gradient(90deg, #ef4444, #f87171);
+}
+
+/* Filtros de Segmentação */
+.filtros-section {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    margin-bottom: 2rem;
+}
+
+.filtros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.filtro-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.filtro-item label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.filtro-item select {
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    color: #1e293b;
+    background: white;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.filtro-item select:hover {
+    border-color: #3b82f6;
+}
+
+.filtro-item select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.btn-limpar-filtros {
+    padding: 0.75rem 1.5rem;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-limpar-filtros:hover {
+    background: #dc2626;
+}
+
 /* Setores */
 .setores-list {
     display: flex;
